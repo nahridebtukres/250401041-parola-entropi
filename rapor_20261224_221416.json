@@ -1,0 +1,117 @@
+{
+  "arac": "Parola Entropi ve Kirilma Suresi Tahmincisi",
+  "ogrenci_no": "250401041",
+  "tarih": "2026-12-24T22:14:16",
+  "varsayim_saniyede_deneme": 10000000000,
+  "kisisel_esikler_bit": {
+    "critical_alti": 29,
+    "high_alti": 51,
+    "medium_alti": 71
+  },
+  "toplam_parola": 5,
+  "ozet": {
+    "Critical": 1,
+    "High": 1,
+    "Medium": 2,
+    "Low": 1
+  },
+  "bulgular": [
+    {
+      "parola_maskeli": "12****",
+      "sha256_ozet": "8d969eef6ecad3c2",
+      "uzunluk": 6,
+      "karakter_uzayi": 10,
+      "kullanilan_siniflar": [
+        "rakam"
+      ],
+      "entropi_bit": 19,
+      "kirilma_suresi_ortalama": "1 saniyeden az",
+      "kirilma_suresi_en_kotu": "1 saniyeden az",
+      "severity": "Critical",
+      "öneri": [
+        "Parola uzunlugunu en az 12 karaktere cikarin",
+        "Kucuk harf ekleyin",
+        "Buyuk harf ekleyin",
+        "Sembol ekleyin",
+        "Tahmin edilebilir dizi veya sozluk kelimesi kullanmayin"
+      ]
+    },
+    {
+      "parola_maskeli": "ke******",
+      "sha256_ozet": "c8b05cd35e76cdfb",
+      "uzunluk": 8,
+      "karakter_uzayi": 36,
+      "kullanilan_siniflar": [
+        "kucuk_harf",
+        "rakam"
+      ],
+      "entropi_bit": 41,
+      "kirilma_suresi_ortalama": "2 dakika 21 saniye",
+      "kirilma_suresi_en_kotu": "4 dakika 42 saniye",
+      "severity": "High",
+      "öneri": [
+        "Parola uzunlugunu en az 12 karaktere cikarin",
+        "Buyuk harf ekleyin",
+        "Sembol ekleyin"
+      ]
+    },
+    {
+      "parola_maskeli": "Pa*******",
+      "sha256_ozet": "3a7306a7751a1079",
+      "uzunluk": 9,
+      "karakter_uzayi": 62,
+      "kullanilan_siniflar": [
+        "kucuk_harf",
+        "buyuk_harf",
+        "rakam"
+      ],
+      "entropi_bit": 53,
+      "kirilma_suresi_ortalama": "7 gun 20 saat",
+      "kirilma_suresi_en_kotu": "15 gun 16 saat",
+      "severity": "Medium",
+      "öneri": [
+        "Parola uzunlugunu en az 12 karaktere cikarin",
+        "Sembol ekleyin",
+        "Tahmin edilebilir dizi veya sozluk kelimesi kullanmayin"
+      ]
+    },
+    {
+      "parola_maskeli": "Ke*******",
+      "sha256_ozet": "79f3b726faac6da3",
+      "uzunluk": 9,
+      "karakter_uzayi": 94,
+      "kullanilan_siniflar": [
+        "kucuk_harf",
+        "buyuk_harf",
+        "rakam",
+        "sembol"
+      ],
+      "entropi_bit": 58,
+      "kirilma_suresi_ortalama": "331 gun 14 saat",
+      "kirilma_suresi_en_kotu": "1 yil",
+      "severity": "Medium",
+      "öneri": [
+        "Parola uzunlugunu en az 12 karaktere cikarin"
+      ]
+    },
+    {
+      "parola_maskeli": "T9*************",
+      "sha256_ozet": "d4e36ac03f7f73b0",
+      "uzunluk": 15,
+      "karakter_uzayi": 94,
+      "kullanilan_siniflar": [
+        "kucuk_harf",
+        "buyuk_harf",
+        "rakam",
+        "sembol"
+      ],
+      "entropi_bit": 98,
+      "kirilma_suresi_ortalama": "evrenin yasindan uzun (626731035577 yil)",
+      "kirilma_suresi_en_kotu": "evrenin yasindan uzun (1253462071155 yil)",
+      "severity": "Low",
+      "öneri": [
+        "Parola guclu, yine de her sistemde farkli parola kullanin ve parola yoneticisi tercih edin"
+      ]
+    }
+  ]
+}
